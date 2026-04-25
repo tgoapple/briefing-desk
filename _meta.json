@@ -1,0 +1,15 @@
+{
+  "name": "Briefing Desk",
+  "slug": "briefing-desk",
+  "version": "1.1.0",
+  "description": "Daily morning briefing delivered to Telegram — calendar overview, message triage, forex position tracking, follow-ups, and a clear plan for the day.",
+  "tags": ["briefing", "morning", "daily", "productivity", "forex", "trading", "telegram", "chief-of-staff"],
+  "author": "Gary Clucas",
+  "license": "MIT-0",
+  "openclaw": {
+    "requires": {
+      "bins": ["bash"],
+      "tools": []
+    }
+  }
+}
